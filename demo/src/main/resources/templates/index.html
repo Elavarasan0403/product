@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Management System - Welcome</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .welcome-container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 500px;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 2.2em;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .features {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 25px;
+            margin: 30px 0;
+            text-align: left;
+        }
+
+        .features h3 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        .features ul {
+            list-style: none;
+        }
+
+        .features li {
+            color: #555;
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #2ecc71;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .tech-stack {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #eee;
+            color: #999;
+            font-size: 0.9em;
+        }
+
+        .tech-stack p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="welcome-container">
+        <div class="icon">📦</div>
+        <h1>Product Management</h1>
+        <p class="subtitle">Manage your products efficiently with our modern CRUD application</p>
+
+        <div class="features">
+            <h3>Features</h3>
+            <ul>
+                <li>Create new products</li>
+                <li>View all products with search</li>
+                <li>Edit product details</li>
+                <li>Delete products</li>
+                <li>Category filtering</li>
+                <li>Real-time search</li>
+                <li>Responsive design</li>
+            </ul>
+        </div>
+
+        <a href="/products" class="cta-button">🚀 Get Started</a>
+
+        <div class="tech-stack">
+            <p><strong>Powered by:</strong></p>
+            <p>Spring Boot • MySQL • Thymeleaf</p>
+            <p style="margin-top: 10px; font-size: 0.8em;">Java 17 • Maven • HTML5 • CSS3</p>
+        </div>
+    </div>
+
+    <script>
+        // Redirect to products page after 3 seconds if not clicked
+        setTimeout(function() {
+            if (!document.hidden) {
+                // Optional: uncomment to auto-redirect
+                // window.location.href = '/products';
+            }
+        }, 3000);
+    </script>
+</body>
+</html>
